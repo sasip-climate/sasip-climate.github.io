@@ -16,17 +16,29 @@ heroBackground: '/images/ice-bandeau.png'
 
 - _Jendersie, Margenberg, Lessig, Richter_: [**_A robust and stable hybrid neural network/finite element method for 2D flows that generalizes to different geometries_**](https://arxiv.org/abs/2601.16598), _Journal of Computational Physics, January, 2026, preprint_.
 
-- _De Cillis, Carassi, Brajard, Bertino, Broccoli, Iovino, Finn, Bocquet_: [**_Hybrid physics-data-driven modeling for sea ice thermodynamics and transfer learning_**](https://arxiv.org/abs/2601.23190), _QJRMS, January, 2026, preprint_.
-
 - _Fossella, Biferale, Carassi, Cencini, Gupta_: [**_Multiscale data assimilation in turbulent models_**](https://doi.org/10.1103/c1wn-n1j6), _American Physical Society, February, 2026_.
 
-- _Tavri, Horvat, Pearson, Boutin, Hansen, Lee _: [**_Langmuir turbulence in the Arctic Ocean: insights from a coupled sea ice–wave model_**](https://doi.org/10.5194/tc-20-3073-2026), _The Cryosphere, May, 2026_.
+- _De Cillis, Carassi, Brajard, Bertino, Broccoli, Iovino, Finn, Bocquet_: [**_Hybrid physics-data-driven modeling for sea ice thermodynamics and transfer learning_**](https://arxiv.org/abs/2601.23190), _QJRMS, January, 2026_.
 
-- _Camps-Valls, Carassi, de Melo Virissimo, et al. _: [**_Bridging the weather and climate divide with artificial intelligence_**](https://doi.org/10.1038/s41467-026-75787-y), _Nature Communications, August, 2026_.
+- _Tavri, Horvat, Pearson, Boutin, Hansen, Lee_: [**_Langmuir turbulence in the Arctic Ocean: insights from a coupled sea ice–wave model_**](https://doi.org/10.5194/tc-20-3073-2026), _The Cryosphere, May, 2026_.
 
-- _Horvat, Tavri, Mohammadnezhad _: [**_Passive microwave sea ice concentration biases in the Southern Hemisphere revealed by ICESat-2 linear ice fraction_**](https://doi.org/10.1016/j.rse.2026.115723), _Remote Sensing of Environment, October, 2026_.
+- _Camps-Valls, Carassi, de Melo Virissimo, et al._: [**_Bridging the weather and climate divide with artificial intelligence_**](https://doi.org/10.1038/s41467-026-75787-y), _Nature Communications, August, 2026_.
 
-- _Siddiqui, Horvat _: [**_Solar Heating of the Arctic Ocean Driven by Changes to Sea Ice Albedo_**](https://doi.org/10.1029/2026GL123085), _Geophysical Research Letters, October, 2026_.
+- _Fiol, Leroux, Rampal, Brankart_: [**_Arctic sea ice predictability on daily-to-weekly timescales: sensitivity to initial positional errors under different rheology formulations_**](https://doi.org/10.5194/tc-20-4655-2026), _The Cryosphere, August, 2026_.
+
+- _Durand, Rampal, Brodeau_: [**_Ocean-Aware Sea-ice Emulator for Future Hybrid Coupled Prediction Systems_**](https://essopenarchive.org/doi/full/10.22541/essoar.15007260/v1), _ESS Open Archive, August, 2026, preprint_.
+
+- _Rheinlaender, Olason, Heuzé, Boutin_: [**_Pan-Arctic Polynya Activity and Sea-Ice Production in a Coupled Ice-Ocean Model from 2000 to 2018_**](https://doi.org/10.5194/egusphere-2026-5106), _EGUsphere, September, 2026, preprint_.
+
+- _Horvat, Tavri, Mohammadnezhad_: [**_Passive microwave sea ice concentration biases in the Southern Hemisphere revealed by ICESat-2 linear ice fraction_**](https://doi.org/10.1016/j.rse.2026.115723), _Remote Sensing of Environment, October, 2026_.
+
+- _Siddiqui, Horvat_: [**_Solar Heating of the Arctic Ocean Driven by Changes to Sea Ice Albedo_**](https://doi.org/10.1029/2026GL123085), _Geophysical Research Letters, October, 2026_.
+
+- _Spira, O. Dufour, Frenger et al._: [**_No Longer Polar Opposites: The Arctic and the Antarctic Are Converging toward a Seasonally Dominated Sea Ice Regime_**](https://doi.org/10.1175/BAMS-D-25-0340.1), _BAMS, November, 2026_.
+
+- _Ortega, Vancoppenolle, Rousset, Lemaire_: [**_New Representation of Sea Ice Salt Dynamics in NEMO-SI3 v5: Evaluation and Impacts_**](https://doi.org/10.1029/2025MS005487), _JAMES, November, 2026_.
+
+- _Regan, Rheinlaender, Boutin, Semper, Willmes, Olason_: [**_Rapid Winter Mixed-Layer Deepening Linked to Sea Ice Breakup in the Beaufort Sea_**](https://doi.org/10.1029/2025JC022969), _JGR Oceans, November, 2026_.
   
 ---
 # 2025 
@@ -40,8 +52,6 @@ heroBackground: '/images/ice-bandeau.png'
 - _Horvat, Tavri, Mohammednezhad_: [**_Consistent Antarctic sea ice concentration biases from passive microwave satellites resolved via ICESat-2 altimetry_**](https://doi.org/10.21203/rs.3.rs-6272536/v1), _April, 2025, preprint_.
 
 - _Jendersie, Lessig, Richter_: [**_A GPU parallelization of the neXtSIM-DG dynamical core_**](https://doi.org/10.5194/gmd-18-3017-2025), _Geosci. Model Dev, May, 2025_.
-
-- _Regan, Rheinlaender, Boutin, Semper, Willmes, Olason_: [**_Rapid winter mixed-layer deepening linked to sea ice breakup in the Beaufort Sea_**](https://doi.org/10.22541/essoar.175095697.77260616/v1), _ESS Open Archive, June, 2025, preprint_.
 
 - _Finn, Bocquet, Rampal, Durand, Porro, Farchi, Carassi_: [**_Generative AI models capture realistic sea-ice evolution from days to decades_**](https://arxiv.org/abs/2508.14984), _ArXiv, August, 2025, preprint_.
   
