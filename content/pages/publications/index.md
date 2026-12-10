@@ -45,11 +45,7 @@ heroBackground: '/images/ice-bandeau.png'
 
 - _Zhao, Horvat, Gao_: [**_An optimal path threshold method for rigorously identifying extreme climate events_**](https://doi.org/10.1088/1748-9326/adae24), _Environnemental Research Letters, February, 2025_. 
 
-- _Rigotti, Dansereau, Weiss_: [**_Investigating the relation between elastic and relaxation properties of dry, frictional granular media during shear deformation_**](https://doi.org/10.48550/arXiv.2502.17021), _ARXIV, February, 2025, preprint_.
-
 - _Santana, Boutin, Horvat, Ólason, Williams, Rampal_: [**_Modeling Antarctic Sea Ice Variability Using a Brittle Rheology_**](https://doi.org/10.1029/2024MS004584), _Journal of Advances in Modeling Earth Systems, April, 2025_.
-
-- _Horvat, Tavri, Mohammednezhad_: [**_Consistent Antarctic sea ice concentration biases from passive microwave satellites resolved via ICESat-2 altimetry_**](https://doi.org/10.21203/rs.3.rs-6272536/v1), _April, 2025, preprint_.
 
 - _Jendersie, Lessig, Richter_: [**_A GPU parallelization of the neXtSIM-DG dynamical core_**](https://doi.org/10.5194/gmd-18-3017-2025), _Geosci. Model Dev, May, 2025_.
 
@@ -66,6 +62,8 @@ heroBackground: '/images/ice-bandeau.png'
 - _Pasmans, Chen, Finn, Bocquet, Carassi_: [**_Ensemble Kalman filter in latent space using a variational autoencoder pair_**](https://doi.org/10.1002/qj.70070), _QJRMS, November, 2025_.
 
 - _Kuchly, Auvity, Mokus, Bureau, Nicot, Fourgeaud, Dansereau, Eddi, Perrard, Dumont, Moreau_: [**_An integrated multi-instrument methodology for studying marginal ice zone dynamics and wave-ice interactions_**](https://doi.org/10.5194/tc-19-6927-2025), _The Cryosphere, December, 2025_.
+
+- _Rigotti, Dansereau, Weiss_: [**_Investigating the relation between elastic and relaxation properties of dry, frictional granular media during shear deformation_**](https://doi.org/10.1103/rp3b-lzvt), _Physical Review E, December, 2025_.
 
 ---
 # 2024
