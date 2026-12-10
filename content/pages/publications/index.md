@@ -8,7 +8,9 @@ heroBackground: '/images/ice-bandeau.png'
 
 # 2026
 
-- _Mokus, Dansereau, Boutin, Auclair, Tlili_: [**_SWIIFT v0.10: a numerical model of wave-induced sea ice breakup with an energy criterion_**](https://doi.org/10.5194/gmd-19-261-2026), _January, 2026_.
+- _Mokus, Dansereau, Boutin, Auclair, Tlili_: [**_SWIIFT v0.10: a numerical model of wave-induced sea ice breakup with an energy criterion_**](https://doi.org/10.5194/gmd-19-261-2026), _Geoscientific Model Development, January, 2026_.
+
+- _Higgs, Bannister, Skakala, Carassi, Ciavatta_: [**_Hybrid machine learning data assimilation for marine biogeochemistry_**](https://doi.org/10.5194/bg-23-315-2026), _Biogeosciences, January, 2026_.
 
 - _Fiol, Leroux, Rampal, Brankart_: [**_Arctic sea ice predictability on daily-to-weekly timescales: sensitivity to initial positional errors under different rheology formulations_**](https://doi.org/10.5194/egusphere-2025-6379), _January, 2026, preprint_. 
 
@@ -16,6 +18,16 @@ heroBackground: '/images/ice-bandeau.png'
 
 - _De Cillis, Carassi, Brajard, Bertino, Broccoli, Iovino, Finn, Bocquet_: [**_Hybrid physics-data-driven modeling for sea ice thermodynamics and transfer learning_**](https://arxiv.org/abs/2601.23190), _QJRMS, January, 2026, preprint_.
 
+- _Fossella, Biferale, Carassi, Cencini, Gupta_: [**_Multiscale data assimilation in turbulent models_**](https://doi.org/10.1103/c1wn-n1j6), _American Physical Society, February, 2026_.
+
+- _Tavri, Horvat, Pearson, Boutin, Hansen, Lee _: [**_Langmuir turbulence in the Arctic Ocean: insights from a coupled sea ice–wave model_**](https://doi.org/10.5194/tc-20-3073-2026), _The Cryosphere, May, 2026_.
+
+- _Camps-Valls, Carassi, de Melo Virissimo, et al. _: [**_Bridging the weather and climate divide with artificial intelligence_**](https://doi.org/10.1038/s41467-026-75787-y), _Nature Communications, August, 2026_.
+
+- _Horvat, Tavri, Mohammadnezhad _: [**_Passive microwave sea ice concentration biases in the Southern Hemisphere revealed by ICESat-2 linear ice fraction_**](https://doi.org/10.1016/j.rse.2026.115723), _Remote Sensing of Environment, October, 2026_.
+
+- _Siddiqui, Horvat _: [**_Solar Heating of the Arctic Ocean Driven by Changes to Sea Ice Albedo_**](https://doi.org/10.1029/2026GL123085), _Geophysical Research Letters, October, 2026_.
+  
 ---
 # 2025 
 
